@@ -1,0 +1,130 @@
+/* stylee.css */
+
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+  background: linear-gradient(135deg, #ffdde1, #ee9ca7);
+  color: #333;
+  padding: 20px;
+}
+
+.container {
+  max-width: 800px;
+  margin: auto;
+  background: #fff;
+  border-radius: 15px;
+  padding: 30px;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+
+h1 {
+  text-align: center;
+  color: #d63384;
+  margin-bottom: 20px;
+}
+
+.lagu-photo-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 25px;
+}
+
+.lagu {
+  flex: 1;
+}
+
+.lagu h2 {
+  margin-bottom: 10px;
+  color: #444;
+}
+
+audio {
+  width: 100%;
+}
+
+.photo-lagu {
+  flex: 1;
+  text-align: center;
+}
+
+.photo-lagu img {
+  max-width: 100px;
+  border-radius: 15px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+
+  .photo img {
+  width: 180px;
+  height: auto; 
+  border-radius: 10px;
+}
+
+}
+
+.cerita {
+  margin-top: 20px;
+}
+
+.cerita h2 {
+  color: #444;
+  margin-bottom: 10px;
+}
+
+.cerita p {
+  line-height: 1.6;
+  text-align: justify;
+}
+
+.back {
+  margin-top: 25px;
+  text-align: center;
+}
+
+.back a {
+  text-decoration: none;
+  color: white;
+  background: #d63384;
+  padding: 10px 20px;
+  border-radius: 8px;
+  transition: 0.3s;
+}
+
+.back a:hover {
+  background: #a61e5c;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  font-family: Arial, sans-serif;
+  
+  /* Gradasi animasi */
+  background: linear-gradient(270deg, #fce4ec, #e1bee7, #c5cae9, #b3e5fc);
+  background-size: 800% 800%;
+  animation: gradientAnim 15s ease infinite;
+
+  min-height: 100vh;
+}
+
+/* Animasi gradasi */
+@keyframes gradientAnim {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+.container {
+  max-width: 800px;
+  margin: auto;
+  background: rgba(255, 255, 255, 0.9);
+  padding: 20px;
+  border-radius: 16px;
+  box-shadow: 0 4px 16px rgba(0,0,0,0.15);
+}
+
